@@ -1,0 +1,10 @@
+/mysql/data
+*.log
+# Ignore MySQL local data
+mysql/data/
+
+# Ignore logs
+*.log
+
+# Ignore environment files (optional passwords)
+.envxy
